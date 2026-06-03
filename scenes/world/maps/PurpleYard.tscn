@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://rivals_map_purple_yard"]
+
+[ext_resource type="Script" path="res://scripts/world/MapScene.gd" id="1"]
+
+[node name="PurpleYard" type="Node3D"]
+script = ExtResource("1")
+map_name = "Purple Yard"

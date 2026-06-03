@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://rivals_practice"]
+
+[ext_resource type="Script" path="res://scripts/practice/PracticeMode.gd" id="1"]
+
+[node name="PracticeMode" type="Node3D"]
+script = ExtResource("1")
